@@ -125,21 +125,60 @@
           <text x="24" y="254" fill="#666" font-family="Space Mono, monospace" font-size="9">TRANSIT_MESH // LIVE_SOS_ALERT</text>
         </svg>
       `
+    },
+    {
+      id: 'erp-incident-resolver',
+      number: '005',
+      github: 'https://github.com/Yashwanths-hub/erp-incident-resolver',
+      title: 'ERP INCIDENT RESOLVER',
+      subtitle: 'Human-in-the-Loop AI ERPNext Agent',
+      categories: ['ai', 'backend', 'fullstack'],
+      badge: '100% Eval Pass · Claude Tool-Use',
+      summary: 'AI agent that investigates live ERPNext tickets through read-only API calls, explains root causes with verifiable evidence, and executes fixes only after explicit human approval.',
+      stack: ['Python 3.11', 'FastAPI', 'Pydantic v2', 'SQLAlchemy 2', 'Anthropic Claude SDK', 'Next.js 15', 'TypeScript', 'Tailwind CSS', 'SQLite / Postgres', 'ERPNext REST API', 'Docker', 'pytest'],
+      bullets: [
+        'Enforces structural read/write isolation via a swappable ERPConnector interface: investigation uses ReadOnlyERPFacade while ApprovalExecutor gates 5 whitelisted writes behind human sign-off.',
+        'Implements strict agent guardrails including an 8-tool-call cap, 60s timeout, Pydantic-validated structured diagnosis, prompt-injection defense, and automatic escalation below 0.6 confidence.',
+        'Persists full audit trails (tool calls, decisions, token counts, trace IDs) in SQLite/Postgres and achieves 100% accuracy across a 25-ticket evaluation benchmark with pytest and Docker Compose.'
+      ],
+      svg: `
+        <svg class="card-svg-graphic" viewBox="0 0 400 280" fill="none">
+          <rect width="400" height="280" fill="#0d0d0d"/>
+          <defs>
+            <radialGradient id="grad-p5" cx="50%" cy="45%" r="50%">
+              <stop offset="0%" stop-color="#E63224" stop-opacity="0.32"/>
+              <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="200" cy="130" r="115" fill="url(#grad-p5)"/>
+          <!-- Agent pipeline nodes & isolation gate -->
+          <rect x="44" y="106" width="76" height="48" rx="2" stroke="#444" stroke-width="1.2" fill="#151515"/>
+          <rect x="162" y="96" width="76" height="68" rx="2" stroke="#E63224" stroke-width="1.8" fill="#1a1212"/>
+          <rect x="280" y="106" width="76" height="48" rx="2" stroke="#666" stroke-width="1.2" stroke-dasharray="4 3" fill="#151515"/>
+          <line x1="120" y1="130" x2="162" y2="130" stroke="#888" stroke-width="1.5"/>
+          <line x1="238" y1="130" x2="280" y2="130" stroke="#E63224" stroke-width="1.8"/>
+          <circle cx="259" cy="130" r="4" fill="#E63224"/>
+          <text x="58" y="133" fill="#999" font-family="Space Mono, monospace" font-size="8">READ_ONLY</text>
+          <text x="176" y="133" fill="#fff" font-family="Space Mono, monospace" font-size="8">AI_AGENT</text>
+          <text x="294" y="133" fill="#E63224" font-family="Space Mono, monospace" font-size="8">APPROVAL</text>
+          <text x="24" y="254" fill="#666" font-family="Space Mono, monospace" font-size="9">AGENT_TRACE // 25_EVAL_PASS (100%)</text>
+        </svg>
+      `
     }
   ];
 
   const SKILL_VIEWS = {
     stack: [
-      { group: 'Languages', items: ['Java', 'Python', 'SQL'] },
-      { group: 'Backend & Streaming', items: ['Spring Boot', 'RESTful APIs', 'Redis', 'Apache Kafka', 'Maven'] },
-      { group: 'Frontend', items: ['React', 'Next.js (Basic)', 'Tailwind CSS'] },
-      { group: 'Databases & Cloud', items: ['PostgreSQL', 'MySQL', 'Firebase Firestore', 'Firebase Hosting'] },
-      { group: 'Analytics & Tools', items: ['Power BI', 'Tableau', 'Microsoft Excel', 'Git', 'GitHub'] }
+      { group: 'Languages', items: ['Java', 'Python (3.11)', 'TypeScript', 'JavaScript', 'SQL'] },
+      { group: 'Backend & Streaming', items: ['FastAPI', 'Spring Boot', 'Pydantic v2', 'SQLAlchemy 2', 'httpx', 'RESTful APIs', 'Redis', 'Apache Kafka', 'Maven'] },
+      { group: 'Frontend', items: ['Next.js 15', 'React', 'TypeScript', 'Tailwind CSS'] },
+      { group: 'Databases & Cloud', items: ['PostgreSQL', 'MySQL', 'SQLite', 'Firebase Firestore', 'Firebase Hosting', 'Docker & Compose'] },
+      { group: 'ERP, Analytics & Tools', items: ['ERPNext REST API', 'Power BI', 'Tableau', 'Microsoft Excel', 'Git', 'GitHub'] }
     ],
     quality: [
-      { group: 'Testing & Validation', items: ['Unit Testing', 'Test Suite Design', 'REST API Validation', 'SQL Data Validation', 'Deterministic Output Validation', 'Audit-Trail Logging'] },
-      { group: 'AI & ML', items: ['LLM APIs & Embeddings', 'Machine Learning', 'GitHub Copilot', 'Claude'] },
-      { group: 'Currently Exploring', items: ['DeepEval', 'Ragas', 'promptfoo', 'Playwright', 'Appium', 'AWS (S3, Lambda, CloudWatch, IAM)', 'CI/CD'] }
+      { group: 'Testing & Evaluation', items: ['pytest', 'Unit & Integration Testing', '25-Ticket Eval Benchmarks', 'REST API Validation', 'SQL Data Validation', 'Deterministic Output Validation', 'Audit-Trail Logging'] },
+      { group: 'AI Agents & ML', items: ['Anthropic Claude SDK', 'Tool-Use Agent Orchestration', 'LLM Guardrails & Prompt-Injection Defense', 'LLM APIs & Embeddings', 'Machine Learning', 'GitHub Copilot', 'Claude'] },
+      { group: 'Currently Exploring', items: ['SAP S/4HANA OData & RFC', 'DeepEval', 'Ragas', 'promptfoo', 'Playwright', 'Appium', 'AWS (S3, Lambda, CloudWatch, IAM)', 'CI/CD'] }
     ],
     certs: [
       { group: 'Awards & Hackathons', items: ['Winner — Caterpillar Hackathon (Fleet Intelligence System)', 'Recipient — Luminary Award (2025–2026)', 'Top 15 Teams — THREX Hackathon (BrightBud 48-hr MVP)'] },
@@ -204,7 +243,7 @@
 
     const filtered = activeFilter === 'all'
       ? PROJECTS
-      : PROJECTS.filter(p => p.category === activeFilter);
+      : PROJECTS.filter(p => Array.isArray(p.categories) ? p.categories.includes(activeFilter) : p.category === activeFilter);
 
     grid.innerHTML = filtered.map((p, idx) => `
       <article class="project-card reveal-item delay-${(idx % 3) + 1}" data-project-id="${p.id}">

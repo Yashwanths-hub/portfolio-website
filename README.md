@@ -18,6 +18,7 @@ A high-performance personal portfolio website inspired by Swiss editorial and ne
   - **ReachWise** (28-Test Deterministic Appointment Reminder Engine)
   - **BrightBud** (THREX Hackathon Top 15 AI Learning Platform)
   - **Crowd Tracker Pro** (Real-Time Transit & SOS Web App)
+  - **ERP Incident Resolver (Mini Dodge AI)** (Human-in-the-Loop AI ERPNext Support Agent with 100% 25-Ticket Eval Pass)
 - **Direct Interactive Modals**: Detailed architectural breakdowns, technical specifications, and direct GitHub repository links.
 - **Instant Communication**: Single-click email/phone clipboard actions, Chennai geolocation (`13.0827° N · 80.2707° E`), and message submission preview.
 

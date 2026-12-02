@@ -120,7 +120,7 @@
 
           <div class="hero-bio-box">
             <p>
-              Hi, I'm <strong class="text-dark">Yashwanth S</strong> — Computer Science undergraduate at Sathyabama Institute of Science and Technology (CGPA 8.9, Exp. 2027) &amp; Caterpillar Hackathon Winner experienced in React, Java, Spring Boot, PostgreSQL/MySQL, Kafka, and Redis.
+              Hi, I'm <strong class="text-dark">Yashwanth S</strong> — Computer Science undergraduate at Sathyabama Institute of Science and Technology (CGPA 8.9, Exp. 2027) &amp; Caterpillar Hackathon Winner experienced in Java, Spring Boot, Python, FastAPI, React/Next.js, TypeScript, PostgreSQL/MySQL, Kafka, Redis, and AI Agent Systems.
             </p>
           </div>
 
@@ -173,12 +173,12 @@
           <div class="stat-label">CATERPILLAR HACKATHON</div>
         </div>
         <div class="stat-col reveal-item delay-3">
-          <div class="stat-number">4+</div>
+          <div class="stat-number">5+</div>
           <div class="stat-label">END-TO-END PRODUCTION BUILDS</div>
         </div>
         <div class="stat-col reveal-item delay-4">
-          <div class="stat-number">28 TESTS</div>
-          <div class="stat-label">AUDIT-TRAIL DETERMINISM</div>
+          <div class="stat-number">100%</div>
+          <div class="stat-label">25-TICKET EVAL &amp; 28-TEST AUDIT</div>
         </div>
       </div>
     </section>
@@ -206,7 +206,7 @@
           </p>
 
           <p class="about-body-sub">
-            My recent work spans real-time industrial fleet telemetry with Redis and Apache Kafka, policy-enforced notification engines with audit-trail validation, and adaptive AI learning platforms.
+            My recent work spans human-in-the-loop AI agents for ERPNext incident resolution using FastAPI and Anthropic Claude, real-time industrial fleet telemetry with Redis and Apache Kafka, policy-enforced notification engines, and adaptive AI learning platforms.
           </p>
 
           <div class="about-actions">
@@ -218,9 +218,11 @@
 
           <div class="tech-pills-row">
             <span class="tech-pill">Java &amp; Spring Boot</span>
-            <span class="tech-pill">Python &amp; ML</span>
-            <span class="tech-pill">SQL &amp; Relational</span>
-            <span class="tech-pill">React &amp; REST APIs</span>
+            <span class="tech-pill">Python &amp; FastAPI</span>
+            <span class="tech-pill">Next.js &amp; TypeScript</span>
+            <span class="tech-pill">Claude AI &amp; ML</span>
+            <span class="tech-pill">SQL, Redis &amp; Kafka</span>
+            <span class="tech-pill">Docker &amp; REST APIs</span>
           </div>
         </div>
 
@@ -268,23 +270,23 @@
           <div class="services-list">
             <div class="service-item">
               <span class="srv-name">Event-Driven Architecture</span>
-              <span class="srv-desc">Apache Kafka · Spring Boot · Microservices</span>
+              <span class="srv-desc">Apache Kafka · Spring Boot · FastAPI · Microservices</span>
+            </div>
+            <div class="service-item">
+              <span class="srv-name">AI Agents &amp; Tool-Use Systems</span>
+              <span class="srv-desc">Anthropic Claude SDK · Pydantic · Guardrails · 25-Case Evals</span>
             </div>
             <div class="service-item">
               <span class="srv-name">Low-Latency State &amp; Cache</span>
-              <span class="srv-desc">Redis · Session Store · Telemetry Queues</span>
+              <span class="srv-desc">Redis · SQLite · PostgreSQL · Telemetry Queues</span>
             </div>
             <div class="service-item">
               <span class="srv-name">Deterministic Test Engineering</span>
-              <span class="srv-desc">JUnit · 28-Test Suite · Audit Trail JSONL</span>
+              <span class="srv-desc">pytest · JUnit · 28-Test Suite · Audit Trail JSONL</span>
             </div>
             <div class="service-item">
-              <span class="srv-name">AI &amp; Machine Learning</span>
-              <span class="srv-desc">Python · Dyslexia Detection · LLM APIs</span>
-            </div>
-            <div class="service-item">
-              <span class="srv-name">Full-Stack &amp; Relational DBs</span>
-              <span class="srv-desc">React · PostgreSQL · MySQL · REST APIs</span>
+              <span class="srv-name">Full-Stack &amp; ERP Integrations</span>
+              <span class="srv-desc">Next.js · React · TypeScript · ERPNext REST · Docker</span>
             </div>
           </div>
 
@@ -434,6 +436,43 @@
             <div class="card-circle-arrow" aria-label="View Project Details">→</div>
           </div>
         </article>
+
+        <article class="project-card reveal-item delay-2" data-project-id="erp-incident-resolver">
+          <div class="card-visual-box">
+            <svg class="card-svg-graphic" viewBox="0 0 400 280" fill="none">
+              <defs>
+                <radialGradient id="grad-p5" cx="50%" cy="45%" r="50%">
+                  <stop offset="0%" stop-color="#E63224" stop-opacity="0.32"/>
+                  <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="400" height="280" fill="#0d0d0d"/>
+              <circle cx="200" cy="130" r="115" fill="url(#grad-p5)"/>
+              <rect x="44" y="106" width="76" height="48" rx="2" stroke="#444" stroke-width="1.2" fill="#151515"/>
+              <rect x="162" y="96" width="76" height="68" rx="2" stroke="#E63224" stroke-width="1.8" fill="#1a1212"/>
+              <rect x="280" y="106" width="76" height="48" rx="2" stroke="#666" stroke-width="1.2" stroke-dasharray="4 3" fill="#151515"/>
+              <line x1="120" y1="130" x2="162" y2="130" stroke="#888" stroke-width="1.5"/>
+              <line x1="238" y1="130" x2="280" y2="130" stroke="#E63224" stroke-width="1.8"/>
+              <circle cx="259" cy="130" r="4" fill="#E63224"/>
+              <text x="58" y="133" fill="#999" font-family="Space Mono, monospace" font-size="8">READ_ONLY</text>
+              <text x="176" y="133" fill="#fff" font-family="Space Mono, monospace" font-size="8">AI_AGENT</text>
+              <text x="294" y="133" fill="#E63224" font-family="Space Mono, monospace" font-size="8">APPROVAL</text>
+              <text x="24" y="254" fill="#666" font-family="Space Mono, monospace" font-size="9">AGENT_TRACE // 25_EVAL_PASS (100%)</text>
+            </svg>
+          </div>
+          <div class="card-meta-bar">
+            <div class="card-meta-left">
+              <span class="card-num">005</span>
+              <h4 class="card-title">ERP INCIDENT RESOLVER</h4>
+              <span class="card-sub">Human-in-the-Loop AI ERPNext Agent</span>
+              <a href="https://github.com/Yashwanths-hub/erp-incident-resolver" target="_blank" rel="noopener noreferrer" class="card-gh-link" onclick="event.stopPropagation();">
+                <i data-lucide="github" class="w-3 h-3"></i>
+                <span>GitHub Repository</span>
+              </a>
+            </div>
+            <div class="card-circle-arrow" aria-label="View Project Details">→</div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -519,14 +558,20 @@
           <h4 class="cluster-title">Languages</h4>
           <div class="cluster-tags">
             <span class="cluster-tag">Java</span>
-            <span class="cluster-tag">Python</span>
+            <span class="cluster-tag">Python (3.11)</span>
+            <span class="cluster-tag">TypeScript</span>
+            <span class="cluster-tag">JavaScript</span>
             <span class="cluster-tag">SQL</span>
           </div>
         </div>
         <div class="skill-cluster reveal-item delay-2">
           <h4 class="cluster-title">Backend &amp; Streaming</h4>
           <div class="cluster-tags">
+            <span class="cluster-tag">FastAPI</span>
             <span class="cluster-tag">Spring Boot</span>
+            <span class="cluster-tag">Pydantic v2</span>
+            <span class="cluster-tag">SQLAlchemy 2</span>
+            <span class="cluster-tag">httpx</span>
             <span class="cluster-tag">RESTful APIs</span>
             <span class="cluster-tag">Redis</span>
             <span class="cluster-tag">Apache Kafka</span>
@@ -536,8 +581,9 @@
         <div class="skill-cluster reveal-item delay-3">
           <h4 class="cluster-title">Frontend</h4>
           <div class="cluster-tags">
+            <span class="cluster-tag">Next.js 15</span>
             <span class="cluster-tag">React</span>
-            <span class="cluster-tag">Next.js (Basic)</span>
+            <span class="cluster-tag">TypeScript</span>
             <span class="cluster-tag">Tailwind CSS</span>
           </div>
         </div>
@@ -546,13 +592,16 @@
           <div class="cluster-tags">
             <span class="cluster-tag">PostgreSQL</span>
             <span class="cluster-tag">MySQL</span>
+            <span class="cluster-tag">SQLite</span>
             <span class="cluster-tag">Firebase Firestore</span>
             <span class="cluster-tag">Firebase Hosting</span>
+            <span class="cluster-tag">Docker &amp; Compose</span>
           </div>
         </div>
         <div class="skill-cluster reveal-item delay-1">
-          <h4 class="cluster-title">Analytics &amp; Tools</h4>
+          <h4 class="cluster-title">ERP, Analytics &amp; Tools</h4>
           <div class="cluster-tags">
+            <span class="cluster-tag">ERPNext REST API</span>
             <span class="cluster-tag">Power BI</span>
             <span class="cluster-tag">Tableau</span>
             <span class="cluster-tag">Microsoft Excel</span>
